@@ -43,7 +43,7 @@ int main(void) {
   if (setsockopt(sockfd, SOL_SOCKET, SO_REUSEADDR, &opt, sizeof(opt)) < 0) {
     print_msg("setsockopt failed", 1);
     close(sockfd);
-    exit(0);
+    exit(EXIT_FAILURE);
   }
 
   if ((bind(sockfd, (SA*)&servaddr, sizeof(servaddr))) != 0) {
