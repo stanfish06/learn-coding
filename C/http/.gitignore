@@ -1,0 +1,22 @@
+build/
+autom4te.cache/
+
+# Autotools generated
+Makefile.in
+/aclocal.m4
+/compile
+/config.h.in
+/configure
+/depcomp
+/install-sh
+/missing
+
+# In-tree configure / build outputs
+Makefile
+config.h
+config.log
+config.status
+stamp-h1
+.deps/
+*.o
+/src/http.server

@@ -6,7 +6,7 @@
     - src/*
 2. `autoreconf -i` (or --install)
     + this generates stuffs needed to build package
-3. `./configure` 
+3. `./configure`
     + generates Makefile, config.h (used to store flags about the system)
 4. `make`
 
