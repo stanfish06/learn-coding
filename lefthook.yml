@@ -1,0 +1,11 @@
+pre-commit:
+  jobs:
+    - name: format HTMX
+      root: HTMX/
+      glob: "*.ts"
+      run: node_modules/.bin/oxfmt {staged_files}
+      stage_fixed: true
+    - name: lint HTMX
+      root: HTMX/
+      glob: "*.ts"
+      run: node_modules/.bin/oxlint {staged_files}

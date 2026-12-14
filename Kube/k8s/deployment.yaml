@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: myredis
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: myredis
+  template:
+    metadata:
+      labels:
+        app: myredis
+    spec:
+      containers:
+        - name: server
+          image: myredis:0.1
+          imagePullPolicy: Never
+          ports:
+            - name: redis
+              containerPort: 1234
+          env:
+            - name: PORT
+              value: "1234"
+          resources:
+            requests:
+              cpu: 50m
+              memory: 32Mi
+            limits:
+              memory: 64Mi

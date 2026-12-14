@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: myredis
+  labels:
+    app: myredis
+spec:
+  containers:
+    - name: server
+      image: myredis:0.1
+      imagePullPolicy: Never
+      ports:
+        - name: redis
+          containerPort: 1234
+      env:
+        - name: PORT
+          value: "1234"
+      resources:
+        requests:
+          cpu: 50m
+          memory: 32Mi
+        limits:
+          memory: 64Mi

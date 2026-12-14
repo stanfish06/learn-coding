@@ -1,0 +1,25 @@
+{
+  "name": "htmx-playground",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/server.ts",
+    "e2e": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint src tests",
+    "format": "oxfmt src tests"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.3.1",
+    "effect": "4.2.1",
+    "htmx.org": "2.0.11"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/bun": "1.4.5",
+    "lefthook": "2.3.3",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "typescript": "7.0.2"
+  }
+}
